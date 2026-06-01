@@ -1,0 +1,15 @@
+# Minikube & Kubernetes
+.minikube/
+kubectl
+minikube-linux-amd64
+
+# Archives
+*.tar
+*.tar.lz4
+*.zip
+
+# Logs
+*.log
+
+# Temp
+tmp/
